@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        node: [22, 24]
+        node: [22, 24, 26]
         analyzer: ['~0.10.0', '~0.11.0']
     name: Node ${{ matrix.node }}, analyzer ${{ matrix.analyzer }}
     steps:

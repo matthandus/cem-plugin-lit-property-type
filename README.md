@@ -59,7 +59,7 @@ These are the lowercase names the analyzer itself writes for `static properties`
 ## Compatibility
 
 - `@custom-elements-manifest/analyzer` 0.10 and 0.11, with its Lit support on. It's tested against both.
-- Node.js 18 and later.
+- Node.js 22 and later. It's tested on 22, 24 and 26.
 
 ## License
 

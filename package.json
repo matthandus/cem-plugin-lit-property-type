@@ -43,6 +43,6 @@
     "@custom-elements-manifest/analyzer": "^0.11.0"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=22"
   }
 }
