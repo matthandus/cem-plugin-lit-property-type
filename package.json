@@ -1,0 +1,48 @@
+{
+  "name": "cem-plugin-lit-property-type",
+  "version": "1.0.0",
+  "description": "A Custom Elements Manifest Analyzer plugin for Lit. It fills a missing type from the @property({ type }) decorator option on both the member and its attribute.",
+  "keywords": [
+    "custom-elements-manifest",
+    "custom-elements",
+    "cem",
+    "cem-plugin",
+    "analyzer",
+    "lit",
+    "web-components"
+  ],
+  "homepage": "https://github.com/matthandus/cem-plugin-lit-property-type#readme",
+  "bugs": "https://github.com/matthandus/cem-plugin-lit-property-type/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/matthandus/cem-plugin-lit-property-type.git"
+  },
+  "license": "MIT",
+  "author": "Matt Hand",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test \"test/*.test.js\""
+  },
+  "peerDependencies": {
+    "@custom-elements-manifest/analyzer": "^0.10.0 || ^0.11.0"
+  },
+  "devDependencies": {
+    "@custom-elements-manifest/analyzer": "^0.11.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
